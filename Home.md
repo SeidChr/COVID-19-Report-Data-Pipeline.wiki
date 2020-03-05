@@ -1,1 +1,1 @@
-Welcome to the COVID-19-Report-Data-Pipeline wiki!
+![PLOT](https://bitmonkey.z6.web.core.windows.net/plot.png)
