@@ -1,5 +1,5 @@
 The plots are refreshed every moring at 6 UTC with all availabe data from the last day.  
-<a name="top">[Germany](#germanPlot) - [Italy](#italyPlot) - [US](#usPlot) - [South Kora](#southKoreaPlot) - [Iran](#iranPlot) - [France](#francePlot) - [Netherlands](#netherlandsPlot)</a>
+<a name="top">[Germany](#germanPlot) - [Italy](#italyPlot) - [US](#usPlot) - [South Korea](#southKoreaPlot) - [Iran](#iranPlot) - [France](#francePlot) - [Netherlands](#netherlandsPlot)</a>
 <a name="globalPlot">![PLOT GLOBAL](https://bitmonkey.z6.web.core.windows.net/plot.png)</a>  
 [top](#top)
 
