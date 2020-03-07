@@ -1,6 +1,6 @@
 The plots are refreshed every moring at 6 UTC with all availabe data from the last day.
 
-<a name="top">[Existing](#existingPlot) - [Dead](#deadPlot)</a>
+<a name="top">[Global](#globalPlot) - [Existing](#existingPlot) - [Dead](#deadPlot)</a>
 <a name="globalPlot">![PLOT GLOBAL](https://bitmonkey.z6.web.core.windows.net/plot.png)</a>  
 [top](#top)
 <a name="existingPlot">![PLOT EXISTING](https://bitmonkey.z6.web.core.windows.net/plot-existing.png)</a>  
