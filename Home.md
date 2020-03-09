@@ -10,4 +10,4 @@ The combined graphs for a specific metric exclude the regions with low numbers f
 Regional plots will be created for countries above a certain threshold of confirmed cases.
 Since this wiki is manually maintained, the plot for your region may not be available yet. The image however may already be processed.
 You can try to access it by url manipulation. The image url is always  
-`https://bitmonkey.z6.web.core.windows.net/plot-<lowercase region without saces>.png`
+`https://bitmonkey.z6.web.core.windows.net/plot-<lowercase region without spaces>.png`
