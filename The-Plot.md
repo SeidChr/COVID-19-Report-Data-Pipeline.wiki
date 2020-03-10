@@ -7,7 +7,13 @@ The plots are refreshed every moring at 6 UTC with all availabe data from the la
 <a name="chinaPlot">![PLOT CHINA](https://bitmonkey.z6.web.core.windows.net/plot-mainlandchina.png)</a>  
 [top](#top)
 
+<a name="avgPlot">![PLOT AVERAGE](https://bitmonkey.z6.web.core.windows.net/plot-avg.png)</a>  
+[top](#top)
+
 <a name="existingPlot">![PLOT EXISTING](https://bitmonkey.z6.web.core.windows.net/plot-existing.png)</a>  
+[top](#top)
+
+<a name="recoveredPlot">![PLOT RECOVERED](https://bitmonkey.z6.web.core.windows.net/plot-recovered.png)</a>  
 [top](#top)
 
 <a name="deadPlot">![PLOT DEAD](https://bitmonkey.z6.web.core.windows.net/plot-dead.png)</a>  
