@@ -6,6 +6,7 @@ The plots are refreshed every moring at 6 UTC with all availabe data from the la
 [top](#top)
 
 <a name="chinaPlot">![PLOT CHINA](https://bitmonkey.z6.web.core.windows.net/plot-china.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-china.png>  
 [top](#top)
 
 <a name="avgPlot">![PLOT AVERAGE](https://bitmonkey.z6.web.core.windows.net/plot-avg.png)</a>  
