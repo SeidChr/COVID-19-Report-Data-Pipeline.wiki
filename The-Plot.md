@@ -1,22 +1,26 @@
 The plots are refreshed every moring at 6 UTC with all availabe data from the last day.
 
 <a name="top">[global](#globalPlot) - [china](#chinaPlot) - [average](#avgPlot) - [existing](#existingPlot) - [recovered](#recoveredPlot) - [dead](#deadPlot)</a>
-<a name="globalPlot">![PLOT GLOBAL](https://bitmonkey.z6.web.core.windows.net/plot.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot.png>  
+<a name="globalPlot">![PLOT GLOBAL](https://bitmonkey.z6.web.core.windows.net/plot-global.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-global.png>  
 [top](#top)
 
 <a name="chinaPlot">![PLOT CHINA](https://bitmonkey.z6.web.core.windows.net/plot-china.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-china.png>  
 [top](#top)
 
-<a name="avgPlot">![PLOT AVERAGE](https://bitmonkey.z6.web.core.windows.net/plot-avg.png)</a>  
+<a name="averagePlot">![PLOT average](https://bitmonkey.z6.web.core.windows.net/plot-average.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-average.png>  
 [top](#top)
 
-<a name="existingPlot">![PLOT EXISTING](https://bitmonkey.z6.web.core.windows.net/plot-existing.png)</a>  
+<a name="existingPlot">![PLOT existing](https://bitmonkey.z6.web.core.windows.net/plot-existing.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-existing.png>  
 [top](#top)
 
-<a name="recoveredPlot">![PLOT RECOVERED](https://bitmonkey.z6.web.core.windows.net/plot-recovered.png)</a>  
+<a name="recoveredPlot">![PLOT recovered](https://bitmonkey.z6.web.core.windows.net/plot-recovered.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-recovered.png>  
 [top](#top)
 
-<a name="deadPlot">![PLOT DEAD](https://bitmonkey.z6.web.core.windows.net/plot-dead.png)</a>  
+<a name="deadPlot">![PLOT dead](https://bitmonkey.z6.web.core.windows.net/plot-dead.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-dead.png>  
 [top](#top)
