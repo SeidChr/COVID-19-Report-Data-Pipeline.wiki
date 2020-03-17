@@ -6,10 +6,8 @@
 [denmark](#denmarkPlot) - 
 [finland](#finlandPlot) - 
 [france](#francePlot) - 
-[germany](#germanyPlot) - 
 [greece](#greecePlot) - 
 [israel](#israelPlot) - 
-[italy](#italyPlot) - 
 [japan](#japanPlot) - 
 [malaysia](#malaysiaPlot) - 
 [netherlands](#netherlandsPlot) - 
@@ -17,21 +15,26 @@
 [portugal](#portugalPlot) - 
 [qatar](#qatarPlot) - 
 [slovenia](#sloveniaPlot) - 
-[spain](#spainPlot) - 
 [sweden](#swedenPlot) - 
 [switzerland](#switzerlandPlot) - 
-[us](#usPlot) - 
 [china](#chinaPlot) - 
 [czechia](#czechiaPlot) - 
+[germany](#germanyPlot) - 
 [iran](#iranPlot) - 
+[italy](#italyPlot) - 
 [southkorea](#southkoreaPlot) - 
 [others](#othersPlot) - 
+[spain](#spainPlot) - 
 [uk](#ukPlot) - 
+[us](#usPlot) - 
 [average](#averagePlot) - 
 [existing](#existingPlot) - 
 [confirmed](#confirmedPlot) - 
 [recovered](#recoveredPlot) - 
-[dead](#deadPlot)</a>
+[dead](#deadPlot) - 
+[confirmed-n](#confirmed-nPlot) - 
+[confirmed-n1](#confirmed-n1Plot) - 
+[confirmed-n2](#confirmed-n2Plot)</a>
 
 <a name="globalPlot">![PLOT global](https://bitmonkey.z6.web.core.windows.net/plot-global.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-global.png>  
@@ -65,20 +68,12 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-france.png>  
 [top](#top)  
 
-<a name="germanyPlot">![PLOT germany](https://bitmonkey.z6.web.core.windows.net/plot-germany.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-germany.png>  
-[top](#top)  
-
 <a name="greecePlot">![PLOT greece](https://bitmonkey.z6.web.core.windows.net/plot-greece.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-greece.png>  
 [top](#top)  
 
 <a name="israelPlot">![PLOT israel](https://bitmonkey.z6.web.core.windows.net/plot-israel.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-israel.png>  
-[top](#top)  
-
-<a name="italyPlot">![PLOT italy](https://bitmonkey.z6.web.core.windows.net/plot-italy.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-italy.png>  
 [top](#top)  
 
 <a name="japanPlot">![PLOT japan](https://bitmonkey.z6.web.core.windows.net/plot-japan.png)</a>  
@@ -109,20 +104,12 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-slovenia.png>  
 [top](#top)  
 
-<a name="spainPlot">![PLOT spain](https://bitmonkey.z6.web.core.windows.net/plot-spain.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-spain.png>  
-[top](#top)  
-
 <a name="swedenPlot">![PLOT sweden](https://bitmonkey.z6.web.core.windows.net/plot-sweden.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-sweden.png>  
 [top](#top)  
 
 <a name="switzerlandPlot">![PLOT switzerland](https://bitmonkey.z6.web.core.windows.net/plot-switzerland.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-switzerland.png>  
-[top](#top)  
-
-<a name="usPlot">![PLOT us](https://bitmonkey.z6.web.core.windows.net/plot-us.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-us.png>  
 [top](#top)  
 
 <a name="chinaPlot">![PLOT china](https://bitmonkey.z6.web.core.windows.net/plot-china.png)</a>  
@@ -133,8 +120,16 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-czechia.png>  
 [top](#top)  
 
+<a name="germanyPlot">![PLOT germany](https://bitmonkey.z6.web.core.windows.net/plot-germany.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-germany.png>  
+[top](#top)  
+
 <a name="iranPlot">![PLOT iran](https://bitmonkey.z6.web.core.windows.net/plot-iran.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-iran.png>  
+[top](#top)  
+
+<a name="italyPlot">![PLOT italy](https://bitmonkey.z6.web.core.windows.net/plot-italy.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-italy.png>  
 [top](#top)  
 
 <a name="southkoreaPlot">![PLOT southkorea](https://bitmonkey.z6.web.core.windows.net/plot-southkorea.png)</a>  
@@ -145,8 +140,16 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-others.png>  
 [top](#top)  
 
+<a name="spainPlot">![PLOT spain](https://bitmonkey.z6.web.core.windows.net/plot-spain.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-spain.png>  
+[top](#top)  
+
 <a name="ukPlot">![PLOT uk](https://bitmonkey.z6.web.core.windows.net/plot-uk.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-uk.png>  
+[top](#top)  
+
+<a name="usPlot">![PLOT us](https://bitmonkey.z6.web.core.windows.net/plot-us.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-us.png>  
 [top](#top)  
 
 <a name="averagePlot">![PLOT average](https://bitmonkey.z6.web.core.windows.net/plot-average.png)</a>  
@@ -167,5 +170,17 @@
 
 <a name="deadPlot">![PLOT dead](https://bitmonkey.z6.web.core.windows.net/plot-dead.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-dead.png>  
+[top](#top)  
+
+<a name="confirmed-nPlot">![PLOT confirmed-n](https://bitmonkey.z6.web.core.windows.net/plot-confirmed-n.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-confirmed-n.png>  
+[top](#top)  
+
+<a name="confirmed-n1Plot">![PLOT confirmed-n1](https://bitmonkey.z6.web.core.windows.net/plot-confirmed-n1.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-confirmed-n1.png>  
+[top](#top)  
+
+<a name="confirmed-n2Plot">![PLOT confirmed-n2](https://bitmonkey.z6.web.core.windows.net/plot-confirmed-n2.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-confirmed-n2.png>  
 [top](#top)  
 
