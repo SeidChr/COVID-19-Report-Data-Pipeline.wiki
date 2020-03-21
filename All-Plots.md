@@ -133,6 +133,10 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-france-diff.png>  
 [top](#top)  
 
+<a name="finland-diffPlot">![PLOT finland-diff](https://bitmonkey.z6.web.core.windows.net/plot-finland-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-finland-diff.png>  
+[top](#top)  
+
 <a name="francePlot">![PLOT france](https://bitmonkey.z6.web.core.windows.net/plot-france.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-france.png>  
 [top](#top)  
@@ -163,6 +167,34 @@
 
 <a name="israel-diffPlot">![PLOT israel-diff](https://bitmonkey.z6.web.core.windows.net/plot-israel-diff.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-israel-diff.png>  
+[top](#top)  
+
+<a name="greece-diffPlot">![PLOT greece-diff](https://bitmonkey.z6.web.core.windows.net/plot-greece-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-greece-diff.png>  
+[top](#top)  
+
+<a name="icelandPlot">![PLOT iceland](https://bitmonkey.z6.web.core.windows.net/plot-iceland.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-iceland.png>  
+[top](#top)  
+
+<a name="iceland-diffPlot">![PLOT iceland-diff](https://bitmonkey.z6.web.core.windows.net/plot-iceland-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-iceland-diff.png>  
+[top](#top)  
+
+<a name="iranPlot">![PLOT iran](https://bitmonkey.z6.web.core.windows.net/plot-iran.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-iran.png>  
+[top](#top)  
+
+<a name="iran-diffPlot">![PLOT iran-diff](https://bitmonkey.z6.web.core.windows.net/plot-iran-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-iran-diff.png>  
+[top](#top)  
+
+<a name="irelandPlot">![PLOT ireland](https://bitmonkey.z6.web.core.windows.net/plot-ireland.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-ireland.png>  
+[top](#top)  
+
+<a name="ireland-diffPlot">![PLOT ireland-diff](https://bitmonkey.z6.web.core.windows.net/plot-ireland-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-ireland-diff.png>  
 [top](#top)  
 
 <a name="israelPlot">![PLOT israel](https://bitmonkey.z6.web.core.windows.net/plot-israel.png)</a>  
@@ -281,8 +313,8 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-us.png>  
 [top](#top)  
 
-<a name="averagePlot">![PLOT average](https://bitmonkey.z6.web.core.windows.net/plot-average.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-average.png>  
+<a name="swedenPlot">![PLOT sweden](https://bitmonkey.z6.web.core.windows.net/plot-sweden.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-sweden.png>  
 [top](#top)  
 
 <a name="confirmed-nPlot">![PLOT confirmed-n](https://bitmonkey.z6.web.core.windows.net/plot-confirmed-n.png)</a>  
@@ -301,8 +333,8 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-confirmed.png>  
 [top](#top)  
 
-<a name="deadPlot">![PLOT dead](https://bitmonkey.z6.web.core.windows.net/plot-dead.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-dead.png>  
+<a name="ukPlot">![PLOT uk](https://bitmonkey.z6.web.core.windows.net/plot-uk.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-uk.png>  
 [top](#top)  
 
 <a name="existingPlot">![PLOT existing](https://bitmonkey.z6.web.core.windows.net/plot-existing.png)</a>  
