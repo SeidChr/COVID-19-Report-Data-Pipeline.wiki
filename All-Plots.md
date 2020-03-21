@@ -1,5 +1,4 @@
-<a name="top">
-[australia-diff](#australia-diffPlot) - 
+<a name="top">[australia-diff](#australia-diffPlot) - 
 [australia](#australiaPlot) - 
 [austria-diff](#austria-diffPlot) - 
 [austria](#austriaPlot) - 
@@ -62,8 +61,7 @@
 [existing](#existingPlot) - 
 [global-diff](#global-diffPlot) - 
 [global](#globalPlot) - 
-[recovered](#recoveredPlot)
-</a>
+[recovered](#recoveredPlot)</a>
 
 <a name="australia-diffPlot">![PLOT australia-diff](https://bitmonkey.z6.web.core.windows.net/plot-australia-diff.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-australia-diff.png>  
