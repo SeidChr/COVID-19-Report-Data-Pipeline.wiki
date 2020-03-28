@@ -6,9 +6,11 @@
 [dead](#deadPlot) - 
 [dead-n](#dead-nPlot) - 
 [existing](#existingPlot) - 
+[existing-n](#existing-nPlot) - 
 [global](#globalPlot) - 
 [global-diff](#global-diffPlot) - 
-[recovered](#recoveredPlot)</a>
+[recovered](#recoveredPlot) - 
+[recovered-n](#recovered-nPlot)</a>
 <a name="averagePlot">![PLOT average](https://bitmonkey.z6.web.core.windows.net/plot-average.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-average.png>  
 [top](#top)  
@@ -41,6 +43,10 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-existing.png>  
 [top](#top)  
 
+<a name="existing-nPlot">![PLOT existing-n](https://bitmonkey.z6.web.core.windows.net/plot-existing-n.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-existing-n.png>  
+[top](#top)  
+
 <a name="globalPlot">![PLOT global](https://bitmonkey.z6.web.core.windows.net/plot-global.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-global.png>  
 [top](#top)  
@@ -51,5 +57,9 @@
 
 <a name="recoveredPlot">![PLOT recovered](https://bitmonkey.z6.web.core.windows.net/plot-recovered.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-recovered.png>  
+[top](#top)  
+
+<a name="recovered-nPlot">![PLOT recovered-n](https://bitmonkey.z6.web.core.windows.net/plot-recovered-n.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-recovered-n.png>  
 [top](#top)  
 

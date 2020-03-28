@@ -24,10 +24,6 @@
 [france-diff](#france-diffPlot) - 
 [germany](#germanyPlot) - 
 [germany-diff](#germany-diffPlot) - 
-[greece](#greecePlot) - 
-[greece-diff](#greece-diffPlot) - 
-[iceland](#icelandPlot) - 
-[iceland-diff](#iceland-diffPlot) - 
 [indonesia](#indonesiaPlot) - 
 [indonesia-diff](#indonesia-diffPlot) - 
 [iran](#iranPlot) - 
@@ -48,22 +44,20 @@
 [netherlands-diff](#netherlands-diffPlot) - 
 [norway](#norwayPlot) - 
 [norway-diff](#norway-diffPlot) - 
-[others](#othersPlot) - 
-[others-diff](#others-diffPlot) - 
 [pakistan](#pakistanPlot) - 
 [pakistan-diff](#pakistan-diffPlot) - 
 [poland](#polandPlot) - 
 [poland-diff](#poland-diffPlot) - 
 [portugal](#portugalPlot) - 
 [portugal-diff](#portugal-diffPlot) - 
-[qatar](#qatarPlot) - 
-[qatar-diff](#qatar-diffPlot) - 
 [romania](#romaniaPlot) - 
 [romania-diff](#romania-diffPlot) - 
+[russia](#russiaPlot) - 
+[russia-diff](#russia-diffPlot) - 
 [saudiarabia](#saudiarabiaPlot) - 
 [saudiarabia-diff](#saudiarabia-diffPlot) - 
-[singapore](#singaporePlot) - 
-[singapore-diff](#singapore-diffPlot) - 
+[southafrica](#southafricaPlot) - 
+[southafrica-diff](#southafrica-diffPlot) - 
 [southkorea](#southkoreaPlot) - 
 [southkorea-diff](#southkorea-diffPlot) - 
 [spain](#spainPlot) - 
@@ -88,9 +82,11 @@
 [dead](#deadPlot) - 
 [dead-n](#dead-nPlot) - 
 [existing](#existingPlot) - 
+[existing-n](#existing-nPlot) - 
 [global](#globalPlot) - 
 [global-diff](#global-diffPlot) - 
-[recovered](#recoveredPlot)</a>
+[recovered](#recoveredPlot) - 
+[recovered-n](#recovered-nPlot)</a>
 <a name="australiaPlot">![PLOT australia](https://bitmonkey.z6.web.core.windows.net/plot-australia.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-australia.png>  
 [top](#top)  
@@ -195,22 +191,6 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-germany-diff.png>  
 [top](#top)  
 
-<a name="greecePlot">![PLOT greece](https://bitmonkey.z6.web.core.windows.net/plot-greece.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-greece.png>  
-[top](#top)  
-
-<a name="greece-diffPlot">![PLOT greece-diff](https://bitmonkey.z6.web.core.windows.net/plot-greece-diff.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-greece-diff.png>  
-[top](#top)  
-
-<a name="icelandPlot">![PLOT iceland](https://bitmonkey.z6.web.core.windows.net/plot-iceland.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-iceland.png>  
-[top](#top)  
-
-<a name="iceland-diffPlot">![PLOT iceland-diff](https://bitmonkey.z6.web.core.windows.net/plot-iceland-diff.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-iceland-diff.png>  
-[top](#top)  
-
 <a name="indonesiaPlot">![PLOT indonesia](https://bitmonkey.z6.web.core.windows.net/plot-indonesia.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-indonesia.png>  
 [top](#top)  
@@ -291,14 +271,6 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-norway-diff.png>  
 [top](#top)  
 
-<a name="othersPlot">![PLOT others](https://bitmonkey.z6.web.core.windows.net/plot-others.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-others.png>  
-[top](#top)  
-
-<a name="others-diffPlot">![PLOT others-diff](https://bitmonkey.z6.web.core.windows.net/plot-others-diff.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-others-diff.png>  
-[top](#top)  
-
 <a name="pakistanPlot">![PLOT pakistan](https://bitmonkey.z6.web.core.windows.net/plot-pakistan.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-pakistan.png>  
 [top](#top)  
@@ -323,20 +295,20 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-portugal-diff.png>  
 [top](#top)  
 
-<a name="qatarPlot">![PLOT qatar](https://bitmonkey.z6.web.core.windows.net/plot-qatar.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-qatar.png>  
-[top](#top)  
-
-<a name="qatar-diffPlot">![PLOT qatar-diff](https://bitmonkey.z6.web.core.windows.net/plot-qatar-diff.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-qatar-diff.png>  
-[top](#top)  
-
 <a name="romaniaPlot">![PLOT romania](https://bitmonkey.z6.web.core.windows.net/plot-romania.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-romania.png>  
 [top](#top)  
 
 <a name="romania-diffPlot">![PLOT romania-diff](https://bitmonkey.z6.web.core.windows.net/plot-romania-diff.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-romania-diff.png>  
+[top](#top)  
+
+<a name="russiaPlot">![PLOT russia](https://bitmonkey.z6.web.core.windows.net/plot-russia.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-russia.png>  
+[top](#top)  
+
+<a name="russia-diffPlot">![PLOT russia-diff](https://bitmonkey.z6.web.core.windows.net/plot-russia-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-russia-diff.png>  
 [top](#top)  
 
 <a name="saudiarabiaPlot">![PLOT saudiarabia](https://bitmonkey.z6.web.core.windows.net/plot-saudiarabia.png)</a>  
@@ -347,12 +319,12 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-saudiarabia-diff.png>  
 [top](#top)  
 
-<a name="singaporePlot">![PLOT singapore](https://bitmonkey.z6.web.core.windows.net/plot-singapore.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-singapore.png>  
+<a name="southafricaPlot">![PLOT southafrica](https://bitmonkey.z6.web.core.windows.net/plot-southafrica.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-southafrica.png>  
 [top](#top)  
 
-<a name="singapore-diffPlot">![PLOT singapore-diff](https://bitmonkey.z6.web.core.windows.net/plot-singapore-diff.png)</a>  
-<https://bitmonkey.z6.web.core.windows.net/plot-singapore-diff.png>  
+<a name="southafrica-diffPlot">![PLOT southafrica-diff](https://bitmonkey.z6.web.core.windows.net/plot-southafrica-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-southafrica-diff.png>  
 [top](#top)  
 
 <a name="southkoreaPlot">![PLOT southkorea](https://bitmonkey.z6.web.core.windows.net/plot-southkorea.png)</a>  
@@ -451,6 +423,10 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-existing.png>  
 [top](#top)  
 
+<a name="existing-nPlot">![PLOT existing-n](https://bitmonkey.z6.web.core.windows.net/plot-existing-n.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-existing-n.png>  
+[top](#top)  
+
 <a name="globalPlot">![PLOT global](https://bitmonkey.z6.web.core.windows.net/plot-global.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-global.png>  
 [top](#top)  
@@ -461,5 +437,9 @@
 
 <a name="recoveredPlot">![PLOT recovered](https://bitmonkey.z6.web.core.windows.net/plot-recovered.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-recovered.png>  
+[top](#top)  
+
+<a name="recovered-nPlot">![PLOT recovered-n](https://bitmonkey.z6.web.core.windows.net/plot-recovered-n.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-recovered-n.png>  
 [top](#top)  
 
