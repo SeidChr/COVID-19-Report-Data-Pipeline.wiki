@@ -3,6 +3,10 @@
 <https://bitmonkey.z6.web.core.windows.net/plot-global.png>  
 [top](#top)
 
+<a name="global-diffPlot">![PLOT global-diff](https://bitmonkey.z6.web.core.windows.net/plot-global-diff.png)</a>  
+<https://bitmonkey.z6.web.core.windows.net/plot-global-diff.png>  
+[top](#top)
+
 <a name="chinaPlot">![PLOT CHINA](https://bitmonkey.z6.web.core.windows.net/plot-china.png)</a>  
 <https://bitmonkey.z6.web.core.windows.net/plot-china.png>  
 [top](#top)
